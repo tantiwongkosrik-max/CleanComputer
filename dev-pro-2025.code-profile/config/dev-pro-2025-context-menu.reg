@@ -1,0 +1,13 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\Directory\shell\DevPro2025]
+@="Setup Dev-Pro-2025 Environment"
+
+[HKEY_CLASSES_ROOT\Directory\shell\DevPro2025\command]
+@="powershell.exe -Command \"cd '%1'; Setup-DevPro2025; code .\""
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\DevPro2025]
+@="Setup Dev-Pro-2025 Environment Here"
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\DevPro2025\command]
+@="powershell.exe -Command \"Setup-DevPro2025; code .\""
